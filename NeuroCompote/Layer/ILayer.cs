@@ -1,11 +1,12 @@
-﻿using NeuroCompote.Neurons;
+﻿using NeuroCompote.Activation;
+using NeuroCompote.Neuron;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Layers
+namespace NeuroCompote.Layer
 {
     public interface ILayer
     {

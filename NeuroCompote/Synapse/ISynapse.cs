@@ -1,10 +1,11 @@
-﻿using System;
+﻿using NeuroCompote.Neuron;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Neurons
+namespace NeuroCompote.Synapse
 {
     public interface ISynapse
     {

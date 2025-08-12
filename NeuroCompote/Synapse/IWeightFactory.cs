@@ -4,9 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Network
+namespace NeuroCompote.Synapse
 {
-    internal class LayersBuilder
+    public interface IWeightFactory
     {
+        double CreateWeight();
     }
 }

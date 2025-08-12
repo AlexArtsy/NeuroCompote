@@ -1,4 +1,4 @@
-﻿using NeuroCompote.Layers;
+﻿using NeuroCompote.Layer;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace NeuroCompote.Network
 {
-    public interface INeuralNetwork
+    public interface INeuron
     {
         List<ILayer> Layers { get; }
         double[] Calculate(double[] inputs);

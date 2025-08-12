@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace NeuroCompote.Activation
 {
-    internal class Sigmoid : IActivation
+    public class Sigmoid : IActivation
     {
         private readonly double sigma;
         public double Calculate(double x)

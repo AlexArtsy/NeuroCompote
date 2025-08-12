@@ -1,11 +1,12 @@
-﻿using NeuroCompote.Utils;
+﻿using NeuroCompote.Neuron;
+using NeuroCompote.Utils;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Neurons
+namespace NeuroCompote.Synapse
 {
     public class Synapse : ISynapse
     {
@@ -14,13 +15,13 @@ namespace NeuroCompote.Neurons
 
         public double GetValue()
         {
-            return this.Neuron.Output;
+            return Neuron.Output;
         }
 
-        public Synapse(INeuron neuron)
+        public Synapse(INeuron neuron, IWeightFactory weightFactory)
         {
-            this.Neuron = neuron;
-            this.Weight = RndGen.GetWeight();
+            Neuron = neuron;
+            Weight = weightFactory.CreateWeight();
         }
     }
 }

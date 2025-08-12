@@ -1,11 +1,12 @@
 ﻿using NeuroCompote.Activation;
+using NeuroCompote.Synapse;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Neurons
+namespace NeuroCompote.Neuron
 {
     public class Neuron : INeuron
     {
@@ -16,7 +17,7 @@ namespace NeuroCompote.Neurons
         private double GetWeightedSum()
         {
             double sum = 0;
-            this.Synapses.ForEach(s =>
+            Synapses.ForEach(s =>
             {
                 sum += s.Weight * s.GetValue();
             });
@@ -25,15 +26,15 @@ namespace NeuroCompote.Neurons
 
         public double CalculateOutput()
         {
-            this.Output = ActivationFunc.Calculate(GetWeightedSum());
-            return this.Output;
+            Output = ActivationFunc.Calculate(GetWeightedSum());
+            return Output;
         }
 
         #region Constructors
         public Neuron (IActivation activationFunc, List<ISynapse> synapses)
         {
-            this.ActivationFunc = activationFunc;
-            this.Synapses = synapses;
+            ActivationFunc = activationFunc;
+            Synapses = synapses;
         }
         #endregion
     }

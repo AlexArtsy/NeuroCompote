@@ -1,12 +1,13 @@
 ﻿using NeuroCompote.Activation;
 using NeuroCompote.Network;
+using NeuroCompote.Synapse;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote.Neurons
+namespace NeuroCompote.Neuron
 {
     public class NetworkInput : INeuron
     {
@@ -18,7 +19,7 @@ namespace NeuroCompote.Neurons
 
         public double CalculateOutput()
         {
-            return this.Output;
+            return Output;
         }
     }
 }
