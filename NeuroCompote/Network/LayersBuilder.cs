@@ -4,10 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote
+namespace NeuroCompote.Network
 {
-    internal interface IActivation
+    internal class LayersBuilder
     {
-        public double Calculate(double x);
     }
 }

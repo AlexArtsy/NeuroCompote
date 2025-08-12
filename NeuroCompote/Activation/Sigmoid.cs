@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NeuroCompote
+namespace NeuroCompote.Activation
 {
     internal class Sigmoid : IActivation
     {
